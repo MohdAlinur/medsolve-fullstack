@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedSolve Login Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* This now uses the imported "Outfit" font */
+      body {
+        font-family: "Outfit", sans-serif;
+      }
+      /* Custom theme colors from your project */
+      .bg-primary {
+        background-color: #1abc9c;
+      }
+      .hover\:bg-accent:hover {
+        background-color: #17a589;
+      }
+      .text-primary {
+        color: #1abc9c;
+      }
+      .border-primary {
+        border-color: #1abc9c;
+      }
+      /* Lighter teal for backgrounds */
+      .bg-teal-50 {
+        background-color: #f0fdfa;
+      }
+      .text-teal-600 {
+        color: #0d9488;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 flex items-center justify-center min-h-screen p-4">
+    <div
+      class="w-full max-w-md p-8 bg-white rounded-2xl shadow-2xl border border-transparent"
+    >
+      <h1 class="text-3xl font-bold text-center text-gray-800 mb-8">
+        <span class="text-primary">MedSolve</span> Portal
+      </h1>
+      <p class="text-center text-gray-600 mb-10">
+        Please select your role to login.
+      </p>
+
+      <div class="flex flex-col gap-6">
+        <a
+          href="http://localhost:5174"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center p-6 bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-lg hover:border-primary transition-all duration-300 transform hover:-translate-y-1"
+        >
+          <div class="p-3 bg-teal-50 rounded-lg mr-5">
+            <svg
+              class="w-6 h-6 text-teal-600"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.623 0-1.314-.213-2.578-.597-3.75M12 3c-.392 0-.78.023-1.164.065"
+              />
+            </svg>
+          </div>
+          <div>
+            <h2 class="text-xl font-semibold text-gray-800">Admin Login</h2>
+            <p class="text-gray-500">Access the admin dashboard.</p>
+          </div>
+        </a>
+
+        <a
+          href="http://localhost:5175"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center p-6 bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-lg hover:border-primary transition-all duration-300 transform hover:-translate-y-1"
+        >
+          <div class="p-3 bg-teal-50 rounded-lg mr-5">
+            <svg
+              class="w-6 h-6 text-teal-600"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048l2.91-2.91A8.214 8.214 0 0012 3c1.01 0 1.973.187 2.845.533m2.517 1.681A8.23 8.23 0 0112 5.25a8.23 8.23 0 01-3.362.734m6.724 0a8.23 8.23 0 00-3.362-.734m3.362.734v3.362h3.362M12 5.25v3.362H8.638M12 15.75a3 3 0 11-6 0 3 3 0 016 0z"
+              />
+            </svg>
+          </div>
+          <div>
+            <h2 class="text-xl font-semibold text-gray-800">Doctor Login</h2>
+            <p class="text-gray-500">Access your doctor portal.</p>
+          </div>
+        </a>
+
+        <a
+          href="http://localhost:5173/login"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center p-6 bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-lg hover:border-primary transition-all duration-300 transform hover:-translate-y-1"
+        >
+          <div class="p-3 bg-teal-50 rounded-lg mr-5">
+            <svg
+              class="w-6 h-6 text-teal-600"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="M15 10a3 3 0 11-6 0 3 3 0 016 0zm6 2a9 9 0 11-18 0 9 9 0 0118 0zM5.121 17.804A13.937 13.937 0 0112 16c2.5 0 4.847.655 6.879 1.804"
+              ></path>
+            </svg>
+          </div>
+          <div>
+            <h2 class="text-xl font-semibold text-gray-800">Patient Login</h2>
+            <p class="text-gray-500">Book appointments and see results.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>

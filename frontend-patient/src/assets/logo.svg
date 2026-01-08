@@ -1,0 +1,56 @@
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="circleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#259D9C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A9D14C;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="crossGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#259D9C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A9D14C;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="arrowGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#A9D14C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7EC637;stop-opacity:1" />
+    </linearGradient>
+    <style>
+      .med-solve-teal { fill: #259D9C; }
+      .med-solve-green { fill: #A9D14C; }
+      .hospital-text { fill: #666666; }
+    </style>
+  </defs>
+
+  <g transform="translate(100, 100)">
+    <circle r="70" stroke="url(#circleGradient)" stroke-width="12" fill="none" transform="rotate(-90)" />
+
+    <path fill="url(#crossGradient)"
+          d="M -30 -70 V -30 H -70 V 30 H -30 V 70 H 30 V 30 H 70 V -30 H 30 V -70 Z"
+          transform="scale(0.8)"/>
+
+    <path fill="url(#arrowGradient)"
+          d="M -15 20 L 0 -15 L 15 20 Z"
+          transform="translate(0, 15) scale(1.5)" />
+
+    <rect x="-5" y="0" width="10" height="40" fill="#7EC637" transform="translate(0, 5) rotate(180)" />
+
+    <g fill="#0E5E65" stroke="#0E5E65" stroke-width="0.5" transform="scale(0.8)">
+      <line x1="-50" y1="-50" x2="-20" y2="-20"/>
+      <line x1="50" y1="-50" x2="20" y2="-20"/>
+      <line x1="-50" y1="50" x2="-20" y2="20"/>
+      <line x1="50" y1="50" x2="20" y2="20"/>
+      
+      <circle cx="-55" cy="-55" r="1.5"/>
+      <circle cx="55" cy="-55" r="1.5"/>
+      <circle cx="-55" cy="55" r="1.5"/>
+      <circle cx="55" cy="55" r="1.5"/>
+      <circle cx="-20" cy="-20" r="1.5"/>
+      <circle cx="20" cy="-20" r="1.5"/>
+    </g>
+
+  </g>
+
+  <g transform="translate(185, 90)">
+    <text class="med-solve-teal" font-size="38" font-weight="bold" x="0" y="0">Med</text>
+    <text class="med-solve-green" font-size="38" font-weight="bold" x="78" y="0">Solve</text>
+    <text class="hospital-text" font-size="18" x="0" y="30">Hospital Management</text>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+All the login.txt
+*.docx
+*.pdf
+node_modules/
+.env
